@@ -1,4 +1,4 @@
-This is Harleen, 1st year Ph.D. student (Food Science) in the Department of Food Science. My research area encompasses food microbiology  and safety, bioinformatics and public health.
+I am Harleen, a Ph.D. student (Food Science) in the Department of Food Science. My research area encompasses food microbiology  and safety, bioinformatics and public health.
 
 # Course Description 
 
