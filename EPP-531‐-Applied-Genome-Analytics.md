@@ -1,11 +1,14 @@
+Monday, February 05, 2024
+
 Exercise_1: Introduction to the Terminal
 
 # Course Description 
 
 [Link to class GitHub](https://github.com/Lavadav/EPP531_AGA/wiki/EPP-531-%22Applied-Genome-Analytics%22)
 
-To do-
+
 Downloaded the Fasta files using the link:
+
 – https://drive.google.com/file/d/1hdKcsY2FPshxs19mMpvNB6BSuM-LtNco/view?usp=sharing
 – https://drive.google.com/file/d/1aABeXUPSyqpw91kQuxXIsaFwD0-n9eOe/view?usp=sharing
 ▪ Logged on to the Sphinx.
