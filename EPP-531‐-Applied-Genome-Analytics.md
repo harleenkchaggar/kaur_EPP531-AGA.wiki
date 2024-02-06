@@ -29,3 +29,4 @@ Contents of script.sh
 grep ">" Fasta_*.txt | wc -l
 
 ```
+The number of fasta sequences in the fasta files= 15. 
