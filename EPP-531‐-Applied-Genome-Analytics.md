@@ -16,6 +16,9 @@ Exercise_1: Introduction to the Terminal
 hkaur3@sphinx.ag.utk.edu
 ```
 * Change to working directory for class:
+```
+cd /pickett_sphinx/projects/EPP531_AGA/hkaur3
+```
 
 * Created a directory in your folder named: Exercise_1
 ```
