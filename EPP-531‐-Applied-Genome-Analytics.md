@@ -15,8 +15,12 @@ Exercise_1: Introduction to the Terminal
 ```
 hkaur3@sphinx.ag.utk.edu
 ```
+* Change to working directory for class:
 
 * Created a directory in your folder named: Exercise_1
+```
+mkdir Exercise_1/
+```
 * Changed into this directory.
 ``` 
 cd Exercise_1/
