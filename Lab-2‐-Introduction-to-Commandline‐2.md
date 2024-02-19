@@ -16,7 +16,7 @@ Note: Arabidopsis files has trailing spaces throughout because when ran diamond 
 Error: Error reading input stream at line 167563: Invalid character ( ) in sequence
 ```
 Solution: 
-[Found these issues online](https://github.com/bbuchfink/diamond/issues/179)
+[Found these issues online](https://github.com/bbuchfink/diamond/issues/179);
 [Another similar issue:](https://github.com/bbuchfink/diamond/issues/333)
 ```
 I tested out by making a copy of the Araport file and edited it  to keep only a few sequences and deleted everything after the chromosome name (i.e.,  | Symbols: NAC001, NTL10, ANAC001 | NAC domain containing protein 1 | chr1:3760-5630 FORWARD LENGTH=429) and looks like it worked.
