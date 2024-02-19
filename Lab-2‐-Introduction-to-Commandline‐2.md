@@ -7,8 +7,7 @@ diamond makedb --in zebrafish.fasta -d zebrafish
 ## To run Diamond:
 
 ```
-diamond blastp -d zebrafish.1.protein.faa -q ../commandline_lab/Data/mgProteome.fasta -o mgproteome-vs-zebrafish-diamond.txt```
-
+diamond blastp -d zebrafish.1.protein.faa -q ../commandline_lab/Data/mgProteome.fasta -o mgproteome-vs-zebrafish-diamond.txt
 ```
 
 Note: Arabidopsis files has trailing spaces throughout because when ran diamond it gave the following error:
