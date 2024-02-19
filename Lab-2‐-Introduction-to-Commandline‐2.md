@@ -2,7 +2,7 @@
 ###  Add output/results to this wiki
 1. Making a database for blast and running Blast for comparing TAIR10_chr_all.fas (Arabidopsis) with zebrafish.1.protein.faa
 ```
-diamond makedb --in zebrafish.fasta -d zebrafish
+diamond makedb --in ebrafish.1.protein.faa -d zebrafish.1.protein.faa
 ```
 ## To run Diamond:
 
