@@ -40,6 +40,22 @@ source ~/.bashrc
 ```
 apptainer exec -B $PWD /sphinx_local/images/longqc_latest.sif* longQC.py --version
 ```
+### Output on the terminal
+```
+INFO:    Detected Singularity user configuration directory
+/root/LongQC/longQC.py:21: DeprecationWarning: 
+Pyarrow will become a required dependency of pandas in the next major release of pandas (pandas 3.0),
+(to allow more performant data types, such as the Arrow string type, and better interoperability with other libraries)
+but was not found to be installed on your system.
+If this would cause problems for you,
+please provide us feedback at https://github.com/pandas-dev/pandas/issues/54466
+        
+  import pandas as pd
+LongQC 1.2.1
+
+```
+### Note: this is not an error. 
+
 ### Run LongQC
 
 ```
