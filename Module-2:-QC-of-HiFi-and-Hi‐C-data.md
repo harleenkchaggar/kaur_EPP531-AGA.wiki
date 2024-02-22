@@ -1,0 +1,82 @@
+# Goal: QC of HiFi and Hi-C data
+
+## Made a new directory (1_data) to run this portion of the lab here: /pickett_sphinx/projects/EPP531_AGA/hkaur3/1_data
+```
+cd /pickett_sphinx/projects/EPP531_AGA/hkaur3/
+mkdir 1_data/
+cd 1_data/
+```
+
+## Symbolically link data to 1_data/
+### HiFi Data
+ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/PacBioHiFi/m84109_240206_204137_s2.hifi_reads.bc2017.bam .
+ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/PacBioHiFi/m84109_240206_204137_s2.hifi_reads.bc2017.bam.pbi .
+ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/PacBioHiFi/gbru.m84109_240206_204137_s2.hifi_reads.bc2017.bam.md5 .
+
+### Hi-C Data
+ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/Hi-C/results/salbidum01_1334140/Hi-C/salbidum01_1334141_S3HiC_R1.fastq.gz .
+ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/Hi-C/results/salbidum01_1334140/Hi-C/salbidum01_1334141_S3HiC_R2.fastq.gz .
+
+## Sassafras Genome Assembly Pipeline
+### Step 1: QC of Hifi Data
+Edited the bash script by putting the following in my bash script:
+```
+export PATH=$PATH:/pickett_shared/software/apptainer_unprivileged/bin/
+```
+### Apply the change:
+
+```
+source ~/.bashrc
+```
+
+### Test Longqc
+
+```
+apptainer exec -B $PWD /sphinx_local/images/longqc_latest.sif* longQC.py --version
+```
+### Run LongQC
+
+```
+apptainer exec -B $PWD -B /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/PacBioHiFi/ 
+/sphinx_local/images/longqc_latest.sif* longQC.py sampleqc -x pb-hifi -p 4 -o longqc_out/ m84109_240206_204137_s2.hifi_reads.bc2017.bam
+```
+[LongQc Result] **(upload results once finished running)**
+
+### Step 2: Convert BAM to Fastq
+```
+samtools bam2fq m84109_240206_204137_s2.hifi_reads.bc2017.bam > sassafras_samtools_HiFI_reads.fq
+```
+
+### HiFi Fastq Data
+```
+ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/PacBioHiFi/sassafras_samtools_HiFI_reads.fq .
+```
+
+### Step 3: QC of Hi-C Data
+To Load FastQC: 
+```
+spack load fastqc
+```
+### Ran FastQC on Hi-C Files: 
+```
+fastqc *fastq.gz -o Hi-C_fastqc
+```
+[[FastQC html report R1 Result] ](file:///Users/harleenkaur/Desktop/salbidum01_1334141_S3HiC_R1_fastqc.html)
+[[FastQC html report R2 Result]](file:///Users/harleenkaur/Desktop/salbidum01_1334141_S3HiC_R2_fastqc.html)
+
+### Step 4: Genome Assembly with Hifi Data (No Hi-C)
+```
+/sphinx_local/software/hifiasm/hifiasm \
+-o Sassafras_V1.0_no_Hi-C \
+-t 3 \
+--hg-size 800m \
+sassafras_samtools_HiFI_reads.fq
+Step 5: Genome Assembly with Hifi + Hi-C Data
+/sphinx_local/software/hifiasm/hifiasm \
+-o Sassafras_V1.0_with_Hi-C \
+-t 3 \
+--hg-size 800m \
+--h1 salbidum01_1334141_S3HiC_R1.fastq.gz \
+--h2 salbidum01_1334141_S3HiC_R2.fastq.gz \
+sassafras_samtools_HiFI_reads.fq
+```
