@@ -24,6 +24,9 @@ ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/Hi-C/
 ### Step 1: QC of Hifi Data
 Edited the bash script by putting the following in my bash script:
 ```
+nano ~/.bashrc
+```
+```
 export PATH=$PATH:/pickett_shared/software/apptainer_unprivileged/bin/
 ```
 ### Apply the change:
