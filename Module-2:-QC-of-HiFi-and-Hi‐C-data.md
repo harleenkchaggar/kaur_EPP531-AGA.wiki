@@ -85,8 +85,12 @@ fastqc *fastq.gz -o Hi-C_fastqc
 ```
 ## FastQC results:
 
-[R1_fastqc_report.html](file:///Users/harleenkaur/Desktop/salbidum01_1334141_S3HiC_R1_fastqc.html)
-[R2_fastqc_report.html](file:///Users/harleenkaur/Desktop/salbidum01_1334141_S3HiC_R2_fastqc.html)
+[R1_fastqc_report.html]
+![salbidum01_1334141_S3HiC_R1 fastq gz](https://github.com/harleenkchaggar/kaur_EPP531-AGA/assets/132469822/4c95d62e-bb40-40f1-ac07-96ea1f75d6cc)
+
+[R2_fastqc_report.html]
+![salbidum01_1334141_S3HiC_R2 fastq gz](https://github.com/harleenkchaggar/kaur_EPP531-AGA/assets/132469822/25b3800a-b738-428f-a5f1-9c9fb7690f54)
+
 
 
 
