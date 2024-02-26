@@ -65,6 +65,8 @@ apptainer exec -B $PWD -B /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sass
 ## [LongQc Results]
  
 [longqc_outputs.pdf](https://github.com/harleenkchaggar/kaur_EPP531-AGA/files/14410158/longqc_outputs.pdf)
+[LongQC_summary_report.pdf](https://github.com/harleenkchaggar/kaur_EPP531-AGA/files/14410200/LongQC_summary_report.pdf)
+
 
 
 ### Step 2: Convert BAM to Fastq
