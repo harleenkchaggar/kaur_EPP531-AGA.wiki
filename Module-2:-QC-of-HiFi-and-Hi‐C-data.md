@@ -83,8 +83,12 @@ spack load fastqc
 ```
 fastqc *fastq.gz -o Hi-C_fastqc
 ```
-[[FastQC html report R1 Result] ](file:///Users/harleenkaur/Desktop/salbidum01_1334141_S3HiC_R1_fastqc.html)
-[[FastQC html report R2 Result]][(file:///Users/harleenkaur/Desktop/salbidum01_1334141_S3HiC_R2_fastqc.html)]
+## FastQC results:
+
+[R1_fastqc_report.html](file:///Users/harleenkaur/Desktop/salbidum01_1334141_S3HiC_R1_fastqc.html)
+[R2_fastqc_report.html](file:///Users/harleenkaur/Desktop/salbidum01_1334141_S3HiC_R2_fastqc.html)
+
+
 
 ### Step 4: Genome Assembly with Hifi Data (No Hi-C)
 ```
