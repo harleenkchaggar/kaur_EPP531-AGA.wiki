@@ -108,7 +108,10 @@ fastqc *fastq.gz -o Hi-C_fastqc
 -t 3 \
 --hg-size 800m \
 sassafras_samtools_HiFI_reads.fq
-Step 5: Genome Assembly with Hifi + Hi-C Data
+```
+
+### Step 5: Genome Assembly with Hifi + Hi-C Data
+```
 /sphinx_local/software/hifiasm/hifiasm \
 -o Sassafras_V1.0_with_Hi-C \
 -t 3 \
