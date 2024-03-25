@@ -99,8 +99,6 @@ fastqc *fastq.gz -o Hi-C_fastqc
 
 
 
-
-
 ### Step 4: Genome Assembly with Hifi Data (No Hi-C)
 ```
 /sphinx_local/software/hifiasm/hifiasm \
@@ -155,7 +153,22 @@ in=Sassafras_V1.0_with_Hi-C_30X.hic.hap2.p_ctg.fasta \
 ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/Hi-C/results/salbidum01_1334140/Hi-C/salbidum01_1334141_S3HiC_R1.fastq.gz .
 ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/Hi-C/results/salbidum01_1334140/Hi-C/salbidum01_1334141_S3HiC_R2.fastq.gz .
 ```
-* Symbolically linking 103x Hifi Data:
+* Symbolically linking 90x Hifi Data:
 ```
-ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/PacBioHiFi/sassafras_samtools_HiFI_reads.fq .
+ln -s /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/sassafras/raw_data/PacBioHiFi/Sassafras_DS_90x.fastq .
+
+```
+
+### 4. TROUBLESHOOTING WITH (-s) and (--hg-size)
+* **Harleen (1700, 0.4)**, Alina, Aaron, Django (90x)
+```
+/sphinx_local/software/hifiasm/hifiasm \
+-o Sassafras_V1.0_with_Hi-C \
+-t 2 \
+-s (0.4) \
+--hg-size (1700m) \
+--h1 salbidum01_1334141_S3HiC_R1.fastq.gz \
+--h2 salbidum01_1334141_S3HiC_R2.fastq.gz \
+Sassafras_DS_90x.fastq \
+>& hifiasm_output.txt
 ```
