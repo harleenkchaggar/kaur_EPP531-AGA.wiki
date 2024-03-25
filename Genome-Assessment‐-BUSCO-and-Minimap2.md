@@ -3,9 +3,9 @@
 mkdir Busco
 cd Busco
 ```
-### copy the fasta file to the current directory
+### Move the fasta file to the current directory
 ```
-ln -s /pickett_sphinx/projects/EPP531_AGA/hkaur3/busco/Sassafras_V1.0_with_Hi-C_90x_1700_0.4_harleen.hic.hap1.p_ctg.fasta .
+mv /pickett_sphinx/projects/EPP531_AGA/hkaur3/busco/Sassafras_V1.0_with_Hi-C_90x_1700_0.4_harleen.hic.hap1.p_ctg.fasta .
 ```
 Check if BUSCO is loaded by singualirity
 singularity exec -B $PWD /sphinx_local/images/ezlabgva-busco-v5.6.1_cv1.img busco --help
