@@ -18,6 +18,10 @@ singularity exec -B $PWD /sphinx_local/images/ezlabgva-busco-v5.6.1_cv1.img busc
 singularity exec -B $PWD /sphinx_local/images/ezlabgva-busco-v5.6.1_cv1.img busco -i Sassafras_V1.0_with_Hi-
 C_90x_1700_0.4_harleen.hic.hap1.p_ctg.fasta -m genome -l embryophyta -c 5 -o busco_results
 ```
+### Busco output
+[short_summary.specific.embryophyta_odb10.busco_results.txt](https://github.com/harleenkchaggar/kaur_EPP531-AGA/files/14780050/short_summary.specific.embryophyta_odb10.busco_results.txt)
+
+
 
 ### Remove Mitochondria and Chloroplast genome from the assembly >> Django ran this portion in the lab
 ```screen -S Chloro
