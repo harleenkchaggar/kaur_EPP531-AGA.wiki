@@ -21,7 +21,7 @@ C_90x_1700_0.4_harleen.hic.hap1.p_ctg.fasta -m genome -l embryophyta -c 5 -o bus
 ### Busco output
 [short_summary.specific.embryophyta_odb10.busco_results.txt](https://github.com/harleenkchaggar/kaur_EPP531-AGA/files/14780050/short_summary.specific.embryophyta_odb10.busco_results.txt)
 
-### in this output, there is a high number of duplication, potential reasons: duplicate assembly, and ploidy
+* in this output, there is a high number of duplication, potential reasons: duplicate assembly, and ploidy
 
 
 ### Remove Mitochondria and Chloroplast genome from the assembly >> Django ran this portion in the lab
