@@ -35,7 +35,10 @@ bash /pickett_shared/software/3d-dna-201008/finalize/finalize-output-w-stats.sh 
         >& assembly-CP_filtered.fasta.filtered.3d_dna_final.out
 ```
 
-* Note: Download Final .hic and .assembly files for Juicebox
+###  * Note: Download Final .hic and .assembly files for Juicebox 
+- it will be either GUI or web-based. 
+- 
+
 ### Juicebox Documentation
 https://github.com/aidenlab/Juicebox
 [Juicebox Tutorial](https://www.youtube.com/watch?v=Nj7RhQZHM18)
