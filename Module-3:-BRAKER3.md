@@ -10,5 +10,5 @@
 ### BRAKER3 PIPELINE
 1. Training your Augustus multiple times (like in case of AI/machine learning). 
 2. GeneMark-ETP Training: anchors from RNA-seq for training. It will include introns, extrons anchored by RNA-seq data. 
-* AUGUSTUS uses RNA-seq for Prediction. RNA assembly not required- do not need to map RNA (?)
-3. TSEBRA: looks at genes predicted by both and also not predicted by both. 
+3. AUGUSTUS uses RNA-seq for Prediction. RNA assembly not required- do not need to map RNA (?)
+4. TSEBRA: looks at genes predicted by both and also not predicted by both. 
