@@ -12,3 +12,23 @@
 2. GeneMark-ETP Training: anchors from RNA-seq for training. It will include introns, extrons anchored by RNA-seq data. 
 3. AUGUSTUS uses RNA-seq for Prediction. RNA assembly not required- do not need to map RNA (?)
 4. TSEBRA: looks at genes predicted by both and also not predicted by both. 
+
+
+### Code to run BRAKER on test dataset provided by Dr. Yadav
+```
+cp /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/Syri/Redbud_Ragtag_Salsa_Hap2.masked.fasta .
+cp /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/Syri/Redbud_Hap1-rna_Aligned.sortedByCoord.out.bam .
+cp /pickett_sphinx/projects/EPP531_AGA/lyadav_EPPAGA/Syri/Viridiplantae.fa .
+export BRAKER_SIF=/sphinx_local/images/braker3_latest.sif
+export AUGUSTUS_CONFIG_PATH=~/augustus_data
+mkdir braker_hap1
+singularity exec -B $PWD /sphinx_local/images/braker3_latest.sif braker.pl --genome=Redbud_Ragtag_Salsa_Hap2.masked.fasta \
+--bam=Redbud_Hap1-rna_Aligned.sortedByCoord.out.bam \
+--prot_seq=Viridiplantae.fa \
+--workingdir=braker_hap1 \
+--threads 5 \
+--useexisting \
+--gff3 \
+--AUGUSTUS_CONFIG_PATH $AUGUSTUS_CONFIG_PATH \
+--species=Ccanadensis
+```
