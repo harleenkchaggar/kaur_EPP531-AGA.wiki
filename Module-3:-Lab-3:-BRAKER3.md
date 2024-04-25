@@ -83,7 +83,16 @@ singularity exec -B $PWD /sphinx_local/images/braker3_latest.sif braker.pl --gen
 ```
 cat braker.gff3 | awk '{a[$3]++}END{for(k in a){print k,a[k]}}'
 ```
-
+* Output for the stats on gff3 file
+```
+mRNA 25370
+exon 125188
+CDS 125188
+intron 99818
+gene 21715
+start_codon 25354
+stop_codon 25364
+```
 ### homework for next week: BUSCO (https://busco.ezlab.org/) (Lab 4?) on protein fasta sequence. 
 input file: braker.aa
 * we will check BUSCO scores 
