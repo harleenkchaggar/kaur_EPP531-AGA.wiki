@@ -93,7 +93,7 @@ gene 21715
 start_codon 25354
 stop_codon 25364
 ```
-### homework for next week: BUSCO (https://busco.ezlab.org/) (Lab 4?) on protein fasta sequence. 
+### homework for next week: BUSCO (https://busco.ezlab.org/) (Lab 4?) on protein fasta sequence >> I ran this. 
 input file: braker.aa
 ```
 singularity exec -B $PWD /sphinx_local/images/ezlabgva-busco-v5.6.1_cv1.img busco -i braker.aa -m proteins -l embryophyta -c 5 -o busco_results
