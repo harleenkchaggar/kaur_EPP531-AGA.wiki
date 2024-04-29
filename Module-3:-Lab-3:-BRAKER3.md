@@ -95,4 +95,36 @@ stop_codon 25364
 ```
 ### homework for next week: BUSCO (https://busco.ezlab.org/) (Lab 4?) on protein fasta sequence. 
 input file: braker.aa
-* we will check BUSCO scores 
+```
+singularity exec -B $PWD /sphinx_local/images/ezlabgva-busco-v5.6.1_cv1.img busco -i braker.aa -m proteins -l embryophyta -c 5 -o busco_results
+```
+* Result:
+<img width="808" alt="Screenshot 2024-04-29 at 3 08 35 PM" src="https://github.com/harleenkchaggar/kaur_EPP531-AGA/assets/132469822/3b728b68-d06e-44ce-ab41-3b92d0b05ed0">
+* interpretation of results; C=92.8%, it was close to other groups. All the groups used the -l embryophyta. I also changed flag -m (--mode) to proteins, because the last time we ran BUSCO, we used a nucleotide genome file.   
+
+### EnTap
+* The Eukaryotic Non-Model Transcriptome Annotation Pipeline ([EnTAP](https://onlinelibrary.wiley.com/doi/full/10.1111/1755-0998.13106)) is designed to improve the accuracy, speed, and flexibility of functional gene annotation for de novo assembled transcriptomes in non-model eukaryotes. [EnTAP Documentation](https://entap.readthedocs.io/en/v0.8.1-beta/introduction.html)
+
+* Note: We are renaming the BRAKER protein file just to it's easier to recognize it in the future
+mv braker.aa Ccanadensis_protein_hap1.fasta (this name was provided by Dr. Yadav; but can be re-named as per needs). 
+
+* Softlink the protein file to EnTAP directory
+```
+ln -s path_to/Ccanadensis_protein_hap1.fasta .
+```
+* Load the required dependencies
+```
+spack load diamond
+spack load rsem
+spack load interproscan
+spack load transdecoder
+```
+### Run EnTAP
+```
+/sphinx_local/software/EnTAP-1.0.0/bin/EnTAP \
+--runP \
+-i Ccanadensis_protein_hap1.fasta \
+--ini /sphinx_local/software/EnTAP-1.0.0/entap_config_Oct2023.ini \
+-d /sphinx_local/software/EnTAP-1.0.0/bin/uniprot_sprot.dmnd \
+-t 5
+```
